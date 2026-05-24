@@ -36,8 +36,8 @@ def calcular_precio_final(producto, categoria_obj, umbral, tasa_dcto):
 
 # 4. Procesar y mostrar cada producto con precios
 print("=== RESULTADOS DE PROMOCIÓN ===")
-print("Promoción: ", descuento*100, "% descuento en categoría '", categoria_objetivo, "'", sep="")
-print("Condición: precio base > $", format(umbral_precio, ",.0f"), "\n", sep="")
+print("Promoción: ", descuento*100, "% descuento en categoría '", categoria_objetivo, "'")
+print("Condición: precio base > $", format(umbral_precio, ",.0f"), "\n")
 
 # Recorrer toda la matriz del menú
 for producto in menu:
